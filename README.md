@@ -2,7 +2,7 @@
 
 **Your notch becomes a pocket.** Copy as much as you like, then hover over the notch and click a card to paste it.
 
-### [⬇ Download for Mac](https://github.com/agent1o1official/notchtap-downloads/releases/latest/download/Notchtap.dmg) · [Website, with a notch you can try](https://notchtap.com) · [Docs](https://notchtap.com/docs)
+### [⬇ Download for Mac](https://github.com/agent1o1official/notchtap-app/releases/latest/download/Notchtap.dmg) · [Website, with a notch you can try](https://notchtap.com) · [Docs](https://notchtap.com/docs)
 
 For macOS 13 or newer, on Apple silicon and Intel. It works on Macs without a notch too.
 
@@ -39,6 +39,6 @@ Everything works for 14 days, no card needed. After that it's $19 once, for up t
 ## Help
 
 - Answers: [notchtap.com/docs](https://notchtap.com/docs)
-- Found a problem? [Report it here](https://github.com/agent1o1official/notchtap-downloads/issues/new/choose), or write to [support@notchtap.com](mailto:support@notchtap.com). Reports here are public, so never post your license key or anything private.
+- Found a problem? [Report it here](https://github.com/agent1o1official/notchtap-app/issues/new/choose), or write to [support@notchtap.com](mailto:support@notchtap.com). Reports here are public, so never post your license key or anything private.
 
 This repository has the downloads and the reports. The source code isn't public.
