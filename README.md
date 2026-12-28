@@ -36,6 +36,31 @@ Read the [privacy policy](https://notchtap.com/privacy).
 
 Everything works for 14 days, no card needed. After that it's $19 once, for up to 3 Macs.
 
+## Which app fits you?
+
+| You want | Take |
+|---|---|
+| Your copies as cards in the notch, with notes and saved replies | Notchtap |
+| A free, open source list for the keyboard | Maccy |
+| The same clipboard on your iPhone and iPad | Paste |
+| Music in the notch | Boring Notch |
+
+More, with prices: [clipboard managers for Mac](https://notchtap.com/mac-clipboard-manager), [apps for the notch](https://notchtap.com/macbook-notch-apps), [Maccy or Notchtap](https://notchtap.com/maccy-vs-notchtap), [NotchNook alternatives](https://notchtap.com/notchnook-alternatives).
+
+## Questions
+
+**Does it work on a Mac without a notch?** Yes. Messages and cards then come down from the top edge of the screen.
+
+**Does it save my passwords?** Not when you copy them from 1Password, Bitwarden, KeePassXC, Dashlane, Keychain Access or Apple's Passwords app. A password you copy from a normal text looks like any other text, so it is saved. [How to test it](https://notchtap.com/clipboard-manager-passwords-mac).
+
+**Is there a subscription or a free version?** Neither. You can try everything for 14 days, then it's $19 once.
+
+**Does it sync with an iPhone or another Mac?** No. Your history stays on one Mac.
+
+**Why does my Mac block it?** Apple checks apps from developers who pay for its yearly program. Notchtap isn't in it. [Why, and how to allow it](https://notchtap.com/open).
+
+**Is this the same as the other NotchTap projects on GitHub?** No. Those are a pomodoro timer and a tool for notifications. [What is Notchtap?](https://notchtap.com/what-is-notchtap)
+
 ## Help
 
 - Answers: [notchtap.com/docs](https://notchtap.com/docs)
