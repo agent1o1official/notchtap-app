@@ -34,7 +34,7 @@ Read the [privacy policy](https://notchtap.com/privacy).
 
 ## Price
 
-Everything works for 14 days, no card needed. After that it's $14 once until January 31, then $29, for up to 3 Macs. There is a license for 10 Macs too.
+Everything works for 14 days, no card needed. After that it's $14 once for the first 100 buyers, then $29, for up to 3 Macs. The first 100 also get version 2 free. There is a license for 10 Macs too.
 
 ## Which app fits you?
 
@@ -53,7 +53,7 @@ More, with prices: [clipboard managers for Mac](https://notchtap.com/mac-clipboa
 
 **Does it save my passwords?** Not when you copy them from 1Password, Bitwarden, KeePassXC, Dashlane, Keychain Access or Apple's Passwords app. A password you copy from a normal text looks like any other text, so it is saved. [How to test it](https://notchtap.com/clipboard-manager-passwords-mac).
 
-**Is there a subscription or a free version?** Neither. You can try everything for 14 days, then it's $14 once until January 31, then $29.
+**Is there a subscription or a free version?** Neither. You can try everything for 14 days, then it's $14 once for the first 100 buyers, then $29.
 
 **Does it sync with an iPhone or another Mac?** No. Your history stays on one Mac.
 
